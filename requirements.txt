@@ -1,4 +1,7 @@
 python-dotenv
+tesseract-ocr
+libtesseract-dev
+poppler-utils
 streamlit
 sentence-transformers
 langchain-community
