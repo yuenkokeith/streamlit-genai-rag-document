@@ -1,5 +1,6 @@
 python-dotenv
 streamlit
+en-core-web-sm @ https://github.com
 sentence-transformers
 langchain-community
 langchain
