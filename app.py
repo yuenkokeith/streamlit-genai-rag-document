@@ -1,5 +1,9 @@
 import os
 
+os.environ["NLTK_DATA"] = "/tmp/nltk_data"
+os.environ["HF_HOME"] = "/tmp/huggingface"
+os.environ["XDG_CACHE_HOME"] = "/tmp/.cache"
+
 import streamlit as st
 
 from rag_utility import process_document_to_chroma_db, answer_question
