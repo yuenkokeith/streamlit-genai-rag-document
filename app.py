@@ -14,7 +14,7 @@ st.write("🌌 Technology Stack: gpt-oss-120b(LLM Model), groq, huggingface, lan
 # file uploader widget
 uploaded_file = st.file_uploader("You can Upload a PDF file", type=["pdf"])
 
-st.write("After the uploaded is completed, the content will be stored to a vectorDB for LLM to access and use it to answer your question")
+st.write("After the upload is completed, the content will be stored to a vectorDB for LLM to access and use it to answer your question")
 
 st.divider()
 
