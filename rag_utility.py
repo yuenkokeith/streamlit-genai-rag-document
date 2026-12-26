@@ -1,4 +1,10 @@
 import os
+
+os.environ["UNSTRUCTURED_HOME"] = "/tmp/unstructured"
+os.environ["XDG_CACHE_HOME"] = "/tmp/.cache"
+os.environ["NLTK_DATA"] = "/tmp/nltk_data"
+os.makedirs("/tmp/unstructured", exist_ok=True)
+
 from dotenv import load_dotenv
 
 from langchain_community.document_loaders import UnstructuredPDFLoader
