@@ -8,6 +8,13 @@ import streamlit as st
 
 from rag_utility import process_document_to_chroma_db, answer_question
 
+# streamlit page setup
+st.set_page_config(
+    page_title="🚀 Generative AI Document APP with RAG powered",
+    page_icon="",
+    layout="centered",
+)
+
 # set the working directory
 working_dir = os.getcwd()
 
