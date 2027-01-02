@@ -22,6 +22,11 @@ st.title("🚀 Generative AI Document APP with RAG powered")
 st.write("Hello! This is Sin Yuen Ko, and a GenAI powered document system with RAG implemented")
 st.write("This RAG-powered bot can allow loading custom/internal information to the LLM and hence upate, more precise and extend the LLM functionility")
 st.write("🌌 Technology Stack: gpt-oss-120b(LLM Model), groq, huggingface, langchain, sentence-transformers, chroma, python")
+
+st.link_button("🚀 Or visit my other GenAI Chatbot APP", "https://sinyuenko-genai-chatbot.streamlit.app/")
+st.link_button("🚀 Or visit my other GenAI with CrewAI - Multi-Agents System", "https://sinyuenko-genai-multi-ai-agents-system.streamlit.app/")
+
+
 # file uploader widget
 uploaded_file = st.file_uploader("You can Upload a PDF file", type=["pdf"])
 
