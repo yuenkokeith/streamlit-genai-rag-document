@@ -26,6 +26,7 @@ st.write("🌌 Technology Stack: gpt-oss-120b(LLM Model), groq, huggingface, lan
 st.link_button("🚀 Or visit my other GenAI Chatbot APP", "https://sinyuenko-genai-chatbot.streamlit.app/")
 st.link_button("🚀 Or visit my other GenAI with CrewAI - Multi-Agents System", "https://sinyuenko-genai-multi-ai-agents-system.streamlit.app/")
 
+st.write("")
 
 # file uploader widget
 uploaded_file = st.file_uploader("You can Upload a PDF file", type=["pdf"])
